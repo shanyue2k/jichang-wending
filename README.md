@@ -1,6 +1,6 @@
-# 2026 稳定机场推荐
+# GitHub 机场推荐 2026：稳定机场推荐榜
 
-> 按线路稳定性整理的机场推荐榜，每月更新。完整排名、套餐价格表和每 GB 单价见 **[机场稳 jichangwen.com](https://jichangwen.com/)**。
+> GitHub 上的机场推荐榜：按线路稳定性整理的 2026 机场推荐与机场排行榜，每月更新。完整排名、套餐价格表和每 GB 单价见 **[机场稳 jichangwen.com](https://jichangwen.com/)**。
 
 最后更新：2026-12-10
 
@@ -34,6 +34,10 @@
 - [不限时机场推荐](https://jichangwen.com/%E4%B8%8D%E9%99%90%E6%97%B6%E6%9C%BA%E5%9C%BA%E6%8E%A8%E8%8D%90/)
 - [年付机场推荐](https://jichangwen.com/%E5%B9%B4%E4%BB%98%E6%9C%BA%E5%9C%BA%E6%8E%A8%E8%8D%90/)
 - [新手机场推荐](https://jichangwen.com/%E6%96%B0%E6%89%8B%E6%9C%BA%E5%9C%BA%E6%8E%A8%E8%8D%90/)
+- [机场测评汇总（33 家）](https://jichangwen.com/%E6%9C%BA%E5%9C%BA%E6%B5%8B%E8%AF%84/)
+- [机场大全](https://jichangwen.com/%E6%9C%BA%E5%9C%BA%E5%A4%A7%E5%85%A8/)
+- [机场 VPN 推荐](https://jichangwen.com/%E6%9C%BA%E5%9C%BAVPN%E6%8E%A8%E8%8D%90/)
+- [梯子推荐](https://jichangwen.com/%E6%A2%AF%E5%AD%90%E6%8E%A8%E8%8D%90/)
 - [机场优惠码汇总](https://jichangwen.com/%E6%9C%BA%E5%9C%BA%E4%BC%98%E6%83%A0%E7%A0%81/)
 
 ## 怎么挑稳定的机场
